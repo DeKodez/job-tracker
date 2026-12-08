@@ -1,64 +1,21 @@
-AI/ML Jobs in Singapore — 2026-12-07 21:05 UTC
-Total active listings: 31 (was 88)
+AI/ML Jobs in Singapore — 2026-12-08 08:50 UTC
+Total active listings: 17 (was 31)
 
-=== REMOVED (57) ===
-  - [Abnormal AI] Machine Learning Engineer 1 — Singapore, Singapore
-  - [AfterShip] Machine Learning Algorithm Engineer — Singapore, SingaporeActively Hiring
-  - [Aleph (Formerly Red Alpha Cyber)] AI Engineer (No Experience Needed) — Singapore, Singapore
-  - [Apple] Apple Media Products - Senior Machine Learning Engineer, Language AI — Singapore, Singapore
-  - [Apple] Software Engineer, Generative AI & ML — Singapore, Singapore
-  - [Apple] Software Engineer (Data Solutions), Ai & Data Platforms — Singapore
-  - [Arros AI] AI Engineer — Singapore
-  - [Arros AI] AI Engineer--Conversational AI — Singapore
-  - [Augmentus Robotics] AI Engineer (LLM) — Singapore, Singapore
-  - [Boston Consulting Group (BCG)] Forward Deployed AI Engineer (For 2027 intake) — Singapore, SingaporeActively Hiring
-  - [ByteDance] Machine Learning Engineer Graduate (Global E-Commerce, Risk Control) - 2027 Start — SingaporeActively Hiring
-  - [ByteDance] Machine Learning Engineer Graduate (Global E-Commerce, Recommendation) - 2027 Start — SingaporeActively Hiring
-  - [Capco] AI Engineer - All Levels — SingaporeActively Hiring
-  - [Changi Airport Group] Machine Learning Engineer — Singapore, Singapore
-  - [DBS Bank] AVP, AI Engineer, Global Financial Market Technology, Group Technology — Singapore, SingaporeActively Hiring
-  - [DSTA] Engineer/Senior Engineer (Aerospace AI) — Singapore, Singapore
-  - [EY] Junior AI Engineers (Associates/Senior Associates) / Technology Consulting, AI & Data — Singapore, SingaporeActively Hiring
-  - [Energy Market Authority (EMA)] AI Engineer (AI Solution Branch) — Singapore
-  - [FDE Times] AI Engineer — Singapore, Singapore
-  - [FDE Times] Senior AI Engineer — Singapore, Singapore
-  - [Fullerton Health] Artificial Intelligence Engineer (AI) — Singapore, SingaporeActively Hiring
-  - [HongYeGroup] AI engineer — Singapore
-  - [Julius Baer] Machine Learning Engineer — Singapore, Singapore
-  - [Kerry Consulting] Senior applied AI engineer — Singapore River, Central Singapore Community Development Council, SingaporeActively Hiring
-  - [Keysight Technologies] Machine Learning Engineer — Singapore, SingaporeActively Hiring
-  - [Land Transport Authority (LTA) Singapore] [LTA-TRO] SNR/ EXECUTIVE AI/ML ENGINEER, INTELLIGENT TPT SYSTEMS DEVELOPMENT — Singapore, Singapore
-  - [MediaTek] [2027 Campus Hire] AI Algorithm Engineer — SingaporeActively Hiring
-  - [Ministry of Defence of Singapore] AI Developer - DIS — Singapore, Singapore
-  - [Monee] Machine Learning Engineer, LLM/VLM - Monee — Singapore, SingaporeActively Hiring
-  - [Monee] Deep Learning Engineer - Monee — Singapore, SingaporeActively Hiring
-  - [Motional] Senior Machine Learning Engineer - Perception — Singapore
-  - [NCS Group] #EG AI Engineer (Contact Centre) — Singapore, Singapore
-  - [Nanyang Technological University Singapore] AI Engineer (AI Products) — Singapore, Singapore
-  - [National University of Singapore] Senior AI Engineer (AISG-SAF AI Center) — Singapore, SingaporeActively Hiring
-  - [Omio] Senior AI Engineer — SingaporeActively Hiring
-  - [Patsnap] Senior Machine Learning Engineer (AI Agent) — Singapore, SingaporeActively Hiring
-  - [PayPal] Staff Machine Learning Engineer — Singapore, SingaporeActively Hiring
-  - [PayPal] Sr Machine Learning Engineer — Singapore, SingaporeActively Hiring
-  - [RSM - Singapore] Associate, AI Engineering — Singapore, Singapore
-  - [SAP] Senior Machine Learning Engineer - Joule Platform Services, SAP Labs Singapore — Singapore, SingaporeActively Hiring
-  - [SGInnovate] Senior AI & Machine Learning Engineer — Singapore, SingaporeActively Hiring
-  - [SHIELD] Machine Learning Engineer (Risk) — Singapore, SingaporeActively Hiring
-  - [Shopee] Algorithm Engineer (Multimodal AI & Trust Intelligence), Marketplace Intelligence & Data (2027 Graduate) — Singapore, SingaporeActively Hiring
-  - [Singapore Land Authority (SLA)] AI Engineer (Digital, AI and Transformation) — Singapore, Singapore
-  - [Tata Consultancy Services] Generative AI Engineer — Changi, East Region, SingaporeActively Hiring
-  - [TetraMem - Accelerate The World] Machine Learning Engineer — Singapore, Singapore
-  - [The Digital and Intelligence Service (DIS)] Artificial Intelligence (AI) Engineer — Singapore, Singapore
-  - [Thermo Fisher Scientific] Staff/Senior Artificial Intelligence Application Engineer — Singapore, SingaporeActively Hiring
-  - [TikTok] Machine Learning Engineer Graduate (Global E-Commerce) - 2027 Start — Singapore, Singapore
-  - [TikTok] Machine Learning Engineer Graduate (Global E-Commerce, Risk Control) - 2027 Start — Singapore, Singapore
-  - [UOB] VP, Machine Learning Engineer, Enterprise AI, Innovation Group — Singapore, SingaporeActively Hiring
-  - [Unison Group] AI Engineer (Azure AI Solutions) — Singapore, Singapore
-  - [Unravel Carbon] Machine Learning Engineer — Singapore, Singapore
-  - [VISTRA] AI Engineer — Singapore, SingaporeActively Hiring
-  - [VISTRA] AI/Machine Learning Engineer — Singapore, SingaporeActively Hiring
-  - [Viridien] Senior Machine Learning Engineer — Singapore, Singapore
-  - [WD] Staff Engineer - Machine Learning — Singapore, Singapore
+=== REMOVED (14) ===
+  - [Unknown] AI Agent Machine Learning Engineer Graduate (Global E-Commerce, Supply Chain and Logistics) - 2027 Start (PhD) — Singapore
+  - [Unknown] Machine Learning Engineer (AI Search), TikTok Search — Singapore
+  - [Unknown] Senior AI/Machine Learning Engineer — Singapore
+  - [Unknown] Senior AI/Machine Learning Engineer — Singapore
+  - [Unknown] Applied AI / Machine Learning Engineer (Manufacturing) -  Up to S$6,000 #HHL — Singapore
+  - [Unknown] Machine Learning Engineer (AI Search), TikTok Search — Singapore
+  - [Unknown] Machine Learning Engineer - AI Search (ByteDance Singapore) — Singapore
+  - [Unknown] Machine Learning Engineer (AI Search ) - TikTok Search — Singapore
+  - [Unknown] Machine Learning Engineer, AI Search (ByteDance Singapore) — Singapore
+  - [Unknown] Machine Learning Engineer (AI Search ) - TikTok Search — Singapore
+  - [Unknown] AI / Machine Learning Engineer — Singapore
+  - [Unknown] AI Agent Machine Learning Engineer Graduate (Global E-Commerce, Supply Chain and Logistics) - 2027 Start — Singapore
+  - [Unknown] Machine Learning Engineer Intern (Computer Vision & AI) — Singapore
+  - [Unknown] Machine Learning Engineer (Production Systems)| Retail & Supply Chain AI — Singapore
 
 ---
 Full data: /home/runner/work/job-tracker/job-tracker/data/jobs.json
