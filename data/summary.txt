@@ -1,11 +1,17 @@
-AI/ML Jobs in Singapore — 2026-12-16 10:26 UTC
-Total active listings: 26 (was 24)
+AI/ML Jobs in Singapore — 2026-12-17 03:42 UTC
+Total active listings: 27 (was 26)
 
-=== NEW (2) ===
-  + [Unknown] Machine Learning Engineer - AI Search (ByteDance Singapore) — Singapore
-    https://www.mycareersfuture.gov.sg/job/b48939cbe96a1c7726302bcff34aa415
-  + [Unknown] Machine Learning Engineer, AI Search (ByteDance Singapore) — Singapore
-    https://www.mycareersfuture.gov.sg/job/6c4cbdaa0c8e15a2908fca41533419e3
+=== NEW (3) ===
+  + [Google] Technical Program Manager, Platform AI, Device Bring-Ups — Singapore
+    https://www.google.com/about/careers/applications/jobs/results/141010997564318406-technical-program-manager-platform-ai-device-bringups?location=Singapore&q=AI+Engineer+Machine+Learning
+  + [Google] Software Engineer Manager, Platform AI — Singapore
+    https://www.google.com/about/careers/applications/jobs/results/114514279163404998-software-engineer-manager-platform-ai?location=Singapore&q=AI+Engineer+Machine+Learning
+  + [Google] Staff Software Engineer, Machine Learning, TPU Workload Optimization — Singapore
+    https://www.google.com/about/careers/applications/jobs/results/101111919615582918-staff-software-engineer-machine-learning-tpu-workload-optimization?location=Singapore&q=AI+Engineer+Machine+Learning
+
+=== REMOVED (2) ===
+  - [Google] Forward Deployed Engineering Manager, GenAI (Mandarin, English) — Singapore
+  - [Google] Product Manager, Cross Sector Enterprises, Applied AI, DeepMind — Singapore
 
 ---
 Full data: /home/runner/work/job-tracker/job-tracker/data/jobs.json
