@@ -1,17 +1,15 @@
-AI/ML Jobs in Singapore — 2026-12-17 03:42 UTC
-Total active listings: 27 (was 26)
+AI/ML Jobs in Singapore — 2026-12-17 14:42 UTC
+Total active listings: 31 (was 27)
 
-=== NEW (3) ===
-  + [Google] Technical Program Manager, Platform AI, Device Bring-Ups — Singapore
-    https://www.google.com/about/careers/applications/jobs/results/141010997564318406-technical-program-manager-platform-ai-device-bringups?location=Singapore&q=AI+Engineer+Machine+Learning
-  + [Google] Software Engineer Manager, Platform AI — Singapore
-    https://www.google.com/about/careers/applications/jobs/results/114514279163404998-software-engineer-manager-platform-ai?location=Singapore&q=AI+Engineer+Machine+Learning
-  + [Google] Staff Software Engineer, Machine Learning, TPU Workload Optimization — Singapore
-    https://www.google.com/about/careers/applications/jobs/results/101111919615582918-staff-software-engineer-machine-learning-tpu-workload-optimization?location=Singapore&q=AI+Engineer+Machine+Learning
-
-=== REMOVED (2) ===
-  - [Google] Forward Deployed Engineering Manager, GenAI (Mandarin, English) — Singapore
-  - [Google] Product Manager, Cross Sector Enterprises, Applied AI, DeepMind — Singapore
+=== NEW (4) ===
+  + [Google] Senior Data Scientist, Product, Applied AI and Developer Productivity — Singapore
+    https://www.google.com/about/careers/applications/jobs/results/89554196981785286-senior-data-scientist-product-applied-ai-and-developer-productivity?location=Singapore&q=AI+Engineer+Machine+Learning
+  + [Google] Technical Program Manager, Platform AI — Singapore
+    https://www.google.com/about/careers/applications/jobs/results/136691359976170182-technical-program-manager-platform-ai?location=Singapore&q=AI+Engineer+Machine+Learning
+  + [Unknown] AI Agent Machine Learning Engineer Graduate (Global E-Commerce, Supply Chain and Logistics) - 2027 Start — Singapore
+    https://www.mycareersfuture.gov.sg/job/1c0a3cb591bf99882a92972d3381be24
+  + [Unknown] AI Agent Machine Learning Engineer Graduate (Global E-Commerce, Supply Chain and Logistics) - 2027 Start (PhD) — Singapore
+    https://www.mycareersfuture.gov.sg/job/4bece28fa75f94a1c24b74ccdea1a7f2
 
 ---
 Full data: /home/runner/work/job-tracker/job-tracker/data/jobs.json
