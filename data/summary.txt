@@ -1,133 +1,136 @@
-AI/ML Jobs in Singapore — 2026-12-18 14:29 UTC
-Total active listings: 84 (was 85)
+AI/ML Jobs in Singapore — 2026-12-19 02:52 UTC
+Total active listings: 82 (was 84)
 
 === NEW (55) ===
   + [AfterShip] Machine Learning Engineer, AI Agent — Singapore, SingaporeActively Hiring
-    https://sg.linkedin.com/jobs/view/machine-learning-engineer-ai-agent-at-aftership-4499154873?position=1&pageNum=0&refId=2EfuWVWtXt3E9UjN8cJomQ%3D%3D&trackingId=pHGGSRlcTh%2B5R2IfwIqZ%2Bw%3D%3D
+    https://sg.linkedin.com/jobs/view/machine-learning-engineer-ai-agent-at-aftership-4499154873?position=1&pageNum=0&refId=u15J0Stmj%2FB1NMbq6Ak5DQ%3D%3D&trackingId=9IQbsmBYrjeDl3wclmaUPA%3D%3D
   + [AfterShip] Machine Learning Engineer — Singapore, SingaporeActively Hiring
-    https://sg.linkedin.com/jobs/view/machine-learning-engineer-at-aftership-4495729143?position=14&pageNum=0&refId=2EfuWVWtXt3E9UjN8cJomQ%3D%3D&trackingId=XCkOaECNryzpaX9CvXlI7Q%3D%3D
+    https://sg.linkedin.com/jobs/view/machine-learning-engineer-at-aftership-4495729143?position=14&pageNum=0&refId=u15J0Stmj%2FB1NMbq6Ak5DQ%3D%3D&trackingId=p0l3dQz%2FbLzQwPcyie21zw%3D%3D
   + [Aleph (Formerly Red Alpha Cyber)] AI Engineer (No Experience Needed) — Singapore, Singapore
-    https://sg.linkedin.com/jobs/view/ai-engineer-no-experience-needed-at-aleph-formerly-red-alpha-cyber-4492382410?position=45&pageNum=0&refId=2EfuWVWtXt3E9UjN8cJomQ%3D%3D&trackingId=HyAqw8yVprYver34XiEpwQ%3D%3D
+    https://sg.linkedin.com/jobs/view/ai-engineer-no-experience-needed-at-aleph-formerly-red-alpha-cyber-4492382410?position=45&pageNum=0&refId=u15J0Stmj%2FB1NMbq6Ak5DQ%3D%3D&trackingId=TAOG4afyPXVZ8TUtoe2hvg%3D%3D
   + [AppLovin] Machine Learning Engineer – Feed Recommendation — Singapore
-    https://sg.linkedin.com/jobs/view/machine-learning-engineer-%E2%80%93-feed-recommendation-at-applovin-4503972398?position=50&pageNum=0&refId=2EfuWVWtXt3E9UjN8cJomQ%3D%3D&trackingId=GhFkge0G2OdS64j6cHak2w%3D%3D
+    https://sg.linkedin.com/jobs/view/machine-learning-engineer-%E2%80%93-feed-recommendation-at-applovin-4503972398?position=50&pageNum=0&refId=u15J0Stmj%2FB1NMbq6Ak5DQ%3D%3D&trackingId=3zn8pvNC1QKI0Yf5ii4UkQ%3D%3D
   + [Apple] Apple Media Products - Senior Machine Learning Engineer, Language AI — Singapore, Singapore
-    https://sg.linkedin.com/jobs/view/apple-media-products-senior-machine-learning-engineer-language-ai-at-apple-4481643012?position=55&pageNum=0&refId=2EfuWVWtXt3E9UjN8cJomQ%3D%3D&trackingId=jO9hWzTsK6aJ3DpzPNgjxA%3D%3D
+    https://sg.linkedin.com/jobs/view/apple-media-products-senior-machine-learning-engineer-language-ai-at-apple-4481643012?position=55&pageNum=0&refId=u15J0Stmj%2FB1NMbq6Ak5DQ%3D%3D&trackingId=LOfnwwe9HnbMgwOik1td4g%3D%3D
   + [Apple] Software Engineer, Generative AI & ML — Singapore, Singapore
-    https://sg.linkedin.com/jobs/view/software-engineer-generative-ai-ml-at-apple-4414161575?position=16&pageNum=0&refId=2EfuWVWtXt3E9UjN8cJomQ%3D%3D&trackingId=IDrKWhL9oLaYE345CpMhOg%3D%3D
+    https://sg.linkedin.com/jobs/view/software-engineer-generative-ai-ml-at-apple-4414161575?position=16&pageNum=0&refId=u15J0Stmj%2FB1NMbq6Ak5DQ%3D%3D&trackingId=ysugco1CPtnsP0W97KwWZw%3D%3D
   + [Arros AI] AI Engineer--Conversational AI — Singapore
-    https://sg.linkedin.com/jobs/view/ai-engineer-conversational-ai-at-arros-ai-4484462363?position=3&pageNum=0&refId=2EfuWVWtXt3E9UjN8cJomQ%3D%3D&trackingId=Q1%2FshC6NIrf0%2Bfok2PGPFA%3D%3D
+    https://sg.linkedin.com/jobs/view/ai-engineer-conversational-ai-at-arros-ai-4484462363?position=3&pageNum=0&refId=u15J0Stmj%2FB1NMbq6Ak5DQ%3D%3D&trackingId=tcx0EXSjH8o%2BrNFinwnbeA%3D%3D
   + [ByteDance] Machine Learning Engineer Graduate (Global E-Commerce, Recommendation) - 2027 Start — SingaporeActively Hiring
-    https://sg.linkedin.com/jobs/view/machine-learning-engineer-graduate-global-e-commerce-recommendation-2027-start-at-bytedance-4475522252?position=18&pageNum=0&refId=2EfuWVWtXt3E9UjN8cJomQ%3D%3D&trackingId=2JuGcwUV%2Fu6Ym4NMzogXHg%3D%3D
+    https://sg.linkedin.com/jobs/view/machine-learning-engineer-graduate-global-e-commerce-recommendation-2027-start-at-bytedance-4475522252?position=18&pageNum=0&refId=u15J0Stmj%2FB1NMbq6Ak5DQ%3D%3D&trackingId=0W4MX85Jn8uYH8heP3UIlQ%3D%3D
   + [ByteDance] Machine Learning Engineer Graduate (Global E-Commerce, Risk Control) - 2027 Start — SingaporeActively Hiring
-    https://sg.linkedin.com/jobs/view/machine-learning-engineer-graduate-global-e-commerce-risk-control-2027-start-at-bytedance-4475061247?position=4&pageNum=0&refId=2EfuWVWtXt3E9UjN8cJomQ%3D%3D&trackingId=wRiGzylntjT%2FIx%2BbWmqKpA%3D%3D
+    https://sg.linkedin.com/jobs/view/machine-learning-engineer-graduate-global-e-commerce-risk-control-2027-start-at-bytedance-4475061247?position=4&pageNum=0&refId=u15J0Stmj%2FB1NMbq6Ak5DQ%3D%3D&trackingId=Rt%2BBHSbhtSvvy2iZDRp%2FbA%3D%3D
   + [Capco] AI Engineer - All Levels — SingaporeActively Hiring
-    https://sg.linkedin.com/jobs/view/ai-engineer-all-levels-at-capco-4474726884?position=27&pageNum=0&refId=2EfuWVWtXt3E9UjN8cJomQ%3D%3D&trackingId=nVcld5i4P%2BvgsDI2OD1%2FjQ%3D%3D
+    https://sg.linkedin.com/jobs/view/ai-engineer-all-levels-at-capco-4474726884?position=27&pageNum=0&refId=u15J0Stmj%2FB1NMbq6Ak5DQ%3D%3D&trackingId=e2ZTkrLNxN8DJgRC3VNiPw%3D%3D
   + [Changi Airport Group] Machine Learning Engineer — Singapore, Singapore
-    https://sg.linkedin.com/jobs/view/machine-learning-engineer-at-changi-airport-group-4456086381?position=6&pageNum=0&refId=2EfuWVWtXt3E9UjN8cJomQ%3D%3D&trackingId=gjrTpHcXQD%2BjhpapllZODQ%3D%3D
+    https://sg.linkedin.com/jobs/view/machine-learning-engineer-at-changi-airport-group-4456086381?position=6&pageNum=0&refId=u15J0Stmj%2FB1NMbq6Ak5DQ%3D%3D&trackingId=gYG77FZs5wFXKCc2syY2%2Fg%3D%3D
   + [DSTA] Engineer/Senior Engineer (Aerospace AI) — Singapore, Singapore
-    https://sg.linkedin.com/jobs/view/engineer-senior-engineer-aerospace-ai-at-dsta-4334364337?position=34&pageNum=0&refId=2EfuWVWtXt3E9UjN8cJomQ%3D%3D&trackingId=1QWszW25ebx25nE9f1PbyQ%3D%3D
+    https://sg.linkedin.com/jobs/view/engineer-senior-engineer-aerospace-ai-at-dsta-4334364337?position=34&pageNum=0&refId=u15J0Stmj%2FB1NMbq6Ak5DQ%3D%3D&trackingId=pYn14u%2FcyWnWKNHHfVT5SA%3D%3D
   + [EY] Junior AI Engineers (Associates/Senior Associates) / Technology Consulting, AI & Data — Singapore, SingaporeActively Hiring
-    https://sg.linkedin.com/jobs/view/junior-ai-engineers-associates-senior-associates-technology-consulting-ai-data-at-ey-4485889949?position=47&pageNum=0&refId=2EfuWVWtXt3E9UjN8cJomQ%3D%3D&trackingId=pozJ3LnPXegLIwwKWxAT9g%3D%3D
+    https://sg.linkedin.com/jobs/view/junior-ai-engineers-associates-senior-associates-technology-consulting-ai-data-at-ey-4485889949?position=47&pageNum=0&refId=u15J0Stmj%2FB1NMbq6Ak5DQ%3D%3D&trackingId=%2BGtRn80dTycSZwUDIr8HsQ%3D%3D
   + [Fullerton Health] Artificial Intelligence Engineer (AI) — Singapore, SingaporeActively Hiring
-    https://sg.linkedin.com/jobs/view/artificial-intelligence-engineer-ai-at-fullerton-health-4492119503?position=33&pageNum=0&refId=2EfuWVWtXt3E9UjN8cJomQ%3D%3D&trackingId=jYNfha4oyTum7Vmurib9XA%3D%3D
+    https://sg.linkedin.com/jobs/view/artificial-intelligence-engineer-ai-at-fullerton-health-4492119503?position=33&pageNum=0&refId=u15J0Stmj%2FB1NMbq6Ak5DQ%3D%3D&trackingId=c41%2FEe5RPEYeCTDIJhLM1Q%3D%3D
   + [H2O.ai] AI Engineer — Singapore, Singapore
-    https://sg.linkedin.com/jobs/view/ai-engineer-at-h2o-ai-4503912896?position=40&pageNum=0&refId=2EfuWVWtXt3E9UjN8cJomQ%3D%3D&trackingId=VE56lCIpsi%2FU%2BdynScTknQ%3D%3D
+    https://sg.linkedin.com/jobs/view/ai-engineer-at-h2o-ai-4503912896?position=40&pageNum=0&refId=u15J0Stmj%2FB1NMbq6Ak5DQ%3D%3D&trackingId=94je%2Bv9SGlkCBAfdhsfjDQ%3D%3D
   + [HongYeGroup] AI engineer — Singapore
-    https://sg.linkedin.com/jobs/view/ai-engineer-at-hongyegroup-4484456601?position=25&pageNum=0&refId=2EfuWVWtXt3E9UjN8cJomQ%3D%3D&trackingId=mxebWj5Imz9gI7vn67HVeQ%3D%3D
+    https://sg.linkedin.com/jobs/view/ai-engineer-at-hongyegroup-4484456601?position=25&pageNum=0&refId=u15J0Stmj%2FB1NMbq6Ak5DQ%3D%3D&trackingId=b8hR9cvZJDva7rNy%2BAztXA%3D%3D
   + [Julius Baer] Machine Learning Engineer — Singapore, Singapore
-    https://sg.linkedin.com/jobs/view/machine-learning-engineer-at-julius-baer-4486417757?position=35&pageNum=0&refId=2EfuWVWtXt3E9UjN8cJomQ%3D%3D&trackingId=ys1IWFNjUNUvyCYOFd1vDw%3D%3D
+    https://sg.linkedin.com/jobs/view/machine-learning-engineer-at-julius-baer-4486417757?position=35&pageNum=0&refId=u15J0Stmj%2FB1NMbq6Ak5DQ%3D%3D&trackingId=36Ntum0oDLaBKlYFJaFTQg%3D%3D
   + [Kerry Consulting] Senior applied AI engineer — Singapore River, Central Singapore Community Development Council, Singapore
-    https://sg.linkedin.com/jobs/view/senior-applied-ai-engineer-at-kerry-consulting-4495791131?position=41&pageNum=0&refId=2EfuWVWtXt3E9UjN8cJomQ%3D%3D&trackingId=xTwyrihNbTW9sZQkQSf1Gg%3D%3D
-  + [Keysight Technologies] Machine Learning Engineer — Singapore, SingaporeActively Hiring
-    https://sg.linkedin.com/jobs/view/machine-learning-engineer-at-keysight-technologies-4483034186?position=60&pageNum=0&refId=2EfuWVWtXt3E9UjN8cJomQ%3D%3D&trackingId=XnQSazYl9VrMeiDTjtBJ5g%3D%3D
+    https://sg.linkedin.com/jobs/view/senior-applied-ai-engineer-at-kerry-consulting-4495791131?position=41&pageNum=0&refId=u15J0Stmj%2FB1NMbq6Ak5DQ%3D%3D&trackingId=GNrzGJ0GCP6Pve%2BSSGX8Yg%3D%3D
   + [Land Transport Authority (LTA) Singapore] [LTA-TRO] SNR/ EXECUTIVE AI/ML ENGINEER, INTELLIGENT TPT SYSTEMS DEVELOPMENT — Singapore, Singapore
-    https://sg.linkedin.com/jobs/view/lta-tro-snr-executive-ai-ml-engineer-intelligent-tpt-systems-development-at-land-transport-authority-lta-singapore-4466754309?position=15&pageNum=0&refId=2EfuWVWtXt3E9UjN8cJomQ%3D%3D&trackingId=JESvBTIWFbHV6EtTjrfS3w%3D%3D
+    https://sg.linkedin.com/jobs/view/lta-tro-snr-executive-ai-ml-engineer-intelligent-tpt-systems-development-at-land-transport-authority-lta-singapore-4466754309?position=15&pageNum=0&refId=u15J0Stmj%2FB1NMbq6Ak5DQ%3D%3D&trackingId=T22sYKZ23f%2Bdvnyl5H2lPg%3D%3D
   + [MediaTek] [2027 Campus Hire] AI Algorithm Engineer — SingaporeActively Hiring
-    https://sg.linkedin.com/jobs/view/2027-campus-hire-ai-algorithm-engineer-at-mediatek-4457628970?position=22&pageNum=0&refId=2EfuWVWtXt3E9UjN8cJomQ%3D%3D&trackingId=0OFs4u3uLUnViq8Z2CssLg%3D%3D
+    https://sg.linkedin.com/jobs/view/2027-campus-hire-ai-algorithm-engineer-at-mediatek-4457628970?position=22&pageNum=0&refId=u15J0Stmj%2FB1NMbq6Ak5DQ%3D%3D&trackingId=NncFSkU%2B5Tv3wjPe5ASBwQ%3D%3D
   + [Ministry of Defence of Singapore] AI Developer - DIS — Singapore, Singapore
-    https://sg.linkedin.com/jobs/view/ai-developer-dis-at-ministry-of-defence-of-singapore-4493418420?position=44&pageNum=0&refId=2EfuWVWtXt3E9UjN8cJomQ%3D%3D&trackingId=Vk8tZRvm23EcP%2B2JpT1BRA%3D%3D
+    https://sg.linkedin.com/jobs/view/ai-developer-dis-at-ministry-of-defence-of-singapore-4493418420?position=44&pageNum=0&refId=u15J0Stmj%2FB1NMbq6Ak5DQ%3D%3D&trackingId=0ZR2ni5dre0mLIL9qkm6PQ%3D%3D
   + [Monee] Machine Learning Engineer, LLM/VLM - Monee — Singapore, SingaporeActively Hiring
-    https://sg.linkedin.com/jobs/view/machine-learning-engineer-llm-vlm-monee-at-monee-4490702319?position=26&pageNum=0&refId=2EfuWVWtXt3E9UjN8cJomQ%3D%3D&trackingId=IE%2BMIVsrGYNv1lZLH8N9lA%3D%3D
+    https://sg.linkedin.com/jobs/view/machine-learning-engineer-llm-vlm-monee-at-monee-4490702319?position=26&pageNum=0&refId=u15J0Stmj%2FB1NMbq6Ak5DQ%3D%3D&trackingId=he9xyQQYJ6Z50TExFa9GZQ%3D%3D
   + [Monee] Deep Learning Engineer - Monee — Singapore, SingaporeActively Hiring
-    https://sg.linkedin.com/jobs/view/deep-learning-engineer-monee-at-monee-4403196551?position=10&pageNum=0&refId=2EfuWVWtXt3E9UjN8cJomQ%3D%3D&trackingId=8ZcWAK59FRwCJuhfOZjsTw%3D%3D
+    https://sg.linkedin.com/jobs/view/deep-learning-engineer-monee-at-monee-4403196551?position=10&pageNum=0&refId=u15J0Stmj%2FB1NMbq6Ak5DQ%3D%3D&trackingId=OLkVR6VpAjMM%2FUdq82b1AQ%3D%3D
   + [Motional] Senior Machine Learning Engineer - Perception — Singapore
-    https://sg.linkedin.com/jobs/view/senior-machine-learning-engineer-perception-at-motional-4492360931?position=37&pageNum=0&refId=2EfuWVWtXt3E9UjN8cJomQ%3D%3D&trackingId=MVUtyzjrshuIACIi5FzjGw%3D%3D
+    https://sg.linkedin.com/jobs/view/senior-machine-learning-engineer-perception-at-motional-4492360931?position=37&pageNum=0&refId=u15J0Stmj%2FB1NMbq6Ak5DQ%3D%3D&trackingId=PJ7lWnRbsdKUESieGwRXaw%3D%3D
   + [NCS Group] #EG AI Engineer (Contact Centre) — Singapore, Singapore
-    https://sg.linkedin.com/jobs/view/%23eg-ai-engineer-contact-centre-at-ncs-group-4478239863?position=48&pageNum=0&refId=2EfuWVWtXt3E9UjN8cJomQ%3D%3D&trackingId=4xEpxXHm2%2By9f4qkftq%2BAA%3D%3D
+    https://sg.linkedin.com/jobs/view/%23eg-ai-engineer-contact-centre-at-ncs-group-4478239863?position=48&pageNum=0&refId=u15J0Stmj%2FB1NMbq6Ak5DQ%3D%3D&trackingId=2MOdpxvyoaUEMzyt92%2B5kA%3D%3D
   + [Omio] Senior AI Engineer — SingaporeActively Hiring
-    https://sg.linkedin.com/jobs/view/senior-ai-engineer-at-omio-4490572553?position=29&pageNum=0&refId=2EfuWVWtXt3E9UjN8cJomQ%3D%3D&trackingId=PSwpO5fv5%2FVZEVoXJQNkdQ%3D%3D
+    https://sg.linkedin.com/jobs/view/senior-ai-engineer-at-omio-4490572553?position=29&pageNum=0&refId=u15J0Stmj%2FB1NMbq6Ak5DQ%3D%3D&trackingId=OY0KKfQaK7%2Feys0AOvyW%2Bw%3D%3D
   + [Patsnap] Senior Machine Learning Engineer (AI Agent) — Singapore, SingaporeActively Hiring
-    https://sg.linkedin.com/jobs/view/senior-machine-learning-engineer-ai-agent-at-patsnap-4460031989?position=20&pageNum=0&refId=2EfuWVWtXt3E9UjN8cJomQ%3D%3D&trackingId=M1lB9atvDoIJmEtk6Orkuw%3D%3D
-  + [PayPal] Sr Machine Learning Engineer — Singapore, Singapore
-    https://sg.linkedin.com/jobs/view/sr-machine-learning-engineer-at-paypal-4503076481?position=21&pageNum=0&refId=2EfuWVWtXt3E9UjN8cJomQ%3D%3D&trackingId=RRgFbVbsj9VNCasmK7ClwA%3D%3D
+    https://sg.linkedin.com/jobs/view/senior-machine-learning-engineer-ai-agent-at-patsnap-4460031989?position=20&pageNum=0&refId=u15J0Stmj%2FB1NMbq6Ak5DQ%3D%3D&trackingId=HhxCDe7g36Wi%2B9meg9JePA%3D%3D
   + [PayPal] Staff Machine Learning Engineer — Singapore, SingaporeActively Hiring
-    https://sg.linkedin.com/jobs/view/staff-machine-learning-engineer-at-paypal-4495590221?position=7&pageNum=0&refId=2EfuWVWtXt3E9UjN8cJomQ%3D%3D&trackingId=pg8hBm8uP2s%2FVW56ECAujg%3D%3D
+    https://sg.linkedin.com/jobs/view/staff-machine-learning-engineer-at-paypal-4495590221?position=7&pageNum=0&refId=u15J0Stmj%2FB1NMbq6Ak5DQ%3D%3D&trackingId=dgAQNglBFl9LyQjLx5sSqQ%3D%3D
+  + [PayPal] Sr Machine Learning Engineer — Singapore, Singapore
+    https://sg.linkedin.com/jobs/view/sr-machine-learning-engineer-at-paypal-4503076481?position=21&pageNum=0&refId=u15J0Stmj%2FB1NMbq6Ak5DQ%3D%3D&trackingId=lnMfJwm2Cp%2BS1vPN9SsRRg%3D%3D
   + [Prudential Services Singapore Pte Ltd] Generative AI Engineer — Singapore, Singapore
-    https://sg.linkedin.com/jobs/view/generative-ai-engineer-at-prudential-services-singapore-pte-ltd-4501880190?position=54&pageNum=0&refId=2EfuWVWtXt3E9UjN8cJomQ%3D%3D&trackingId=M0Iij7btiL7fE4XLjGmoRQ%3D%3D
+    https://sg.linkedin.com/jobs/view/generative-ai-engineer-at-prudential-services-singapore-pte-ltd-4501880190?position=54&pageNum=0&refId=u15J0Stmj%2FB1NMbq6Ak5DQ%3D%3D&trackingId=fUJ89jOk3USKM7hroH63XQ%3D%3D
+  + [RSM - Singapore] Associate, AI Engineering — Singapore, Singapore
+    https://sg.linkedin.com/jobs/view/associate-ai-engineering-at-rsm-singapore-4486246085?position=60&pageNum=0&refId=u15J0Stmj%2FB1NMbq6Ak5DQ%3D%3D&trackingId=R5t8EN4f7HQLv46%2Fp%2BwatA%3D%3D
   + [Rapsys Tech Solutions] Senior ML / AI Engineer — Singapore, Singapore
-    https://sg.linkedin.com/jobs/view/senior-ml-ai-engineer-at-rapsys-tech-solutions-4502932583?position=8&pageNum=0&refId=2EfuWVWtXt3E9UjN8cJomQ%3D%3D&trackingId=iQsFwsMwGQiueD34Yh5Xpw%3D%3D
+    https://sg.linkedin.com/jobs/view/senior-ml-ai-engineer-at-rapsys-tech-solutions-4502932583?position=8&pageNum=0&refId=u15J0Stmj%2FB1NMbq6Ak5DQ%3D%3D&trackingId=Q%2BN47kxRanlDICzZegcTAQ%3D%3D
   + [Reolink] Lead of AI Engineer | GenAI, LLM & Agentic AI — SingaporeActively Hiring
-    https://sg.linkedin.com/jobs/view/lead-of-ai-engineer-genai-llm-agentic-ai-at-reolink-4497886961?position=59&pageNum=0&refId=2EfuWVWtXt3E9UjN8cJomQ%3D%3D&trackingId=WhpQdh7qRX9Y2O8dLa0Ktg%3D%3D
+    https://sg.linkedin.com/jobs/view/lead-of-ai-engineer-genai-llm-agentic-ai-at-reolink-4497886961?position=59&pageNum=0&refId=u15J0Stmj%2FB1NMbq6Ak5DQ%3D%3D&trackingId=hvR%2BhbCk3P0jV%2Fm1no63wQ%3D%3D
   + [RevUp Consulting] Senior AI Engineer, GenAI and Agentic AI | Global Medtech Group — Singapore, SingaporeActively Hiring
-    https://sg.linkedin.com/jobs/view/senior-ai-engineer-genai-and-agentic-ai-global-medtech-group-at-revup-consulting-4503417472?position=32&pageNum=0&refId=2EfuWVWtXt3E9UjN8cJomQ%3D%3D&trackingId=zvqzhee0I%2Fd%2FY18unYQoDA%3D%3D
+    https://sg.linkedin.com/jobs/view/senior-ai-engineer-genai-and-agentic-ai-global-medtech-group-at-revup-consulting-4503417472?position=32&pageNum=0&refId=u15J0Stmj%2FB1NMbq6Ak5DQ%3D%3D&trackingId=N0mS78Hc%2B%2FwfG0nVm5B2oA%3D%3D
   + [SAP] Senior Machine Learning Engineer - Joule Platform Services, SAP Labs Singapore — Singapore, SingaporeActively Hiring
-    https://sg.linkedin.com/jobs/view/senior-machine-learning-engineer-joule-platform-services-sap-labs-singapore-at-sap-4404211897?position=39&pageNum=0&refId=2EfuWVWtXt3E9UjN8cJomQ%3D%3D&trackingId=W3UbmsXuyCLyqQty%2FKKnRA%3D%3D
+    https://sg.linkedin.com/jobs/view/senior-machine-learning-engineer-joule-platform-services-sap-labs-singapore-at-sap-4404211897?position=39&pageNum=0&refId=u15J0Stmj%2FB1NMbq6Ak5DQ%3D%3D&trackingId=TROEaYJVFyHIFJvlAt8kAQ%3D%3D
   + [SGInnovate] Senior AI & Machine Learning Engineer — Singapore, SingaporeActively Hiring
-    https://sg.linkedin.com/jobs/view/senior-ai-machine-learning-engineer-at-sginnovate-4461386207?position=19&pageNum=0&refId=2EfuWVWtXt3E9UjN8cJomQ%3D%3D&trackingId=E9FQQkXmmrqetPMQr4eEog%3D%3D
+    https://sg.linkedin.com/jobs/view/senior-ai-machine-learning-engineer-at-sginnovate-4461386207?position=19&pageNum=0&refId=u15J0Stmj%2FB1NMbq6Ak5DQ%3D%3D&trackingId=SZUQUFSN2Bm%2Fd4wSgfJlLQ%3D%3D
   + [SHIELD] Machine Learning Engineer (Risk) — Singapore, SingaporeActively Hiring
-    https://sg.linkedin.com/jobs/view/machine-learning-engineer-risk-at-shield-3992961031?position=23&pageNum=0&refId=2EfuWVWtXt3E9UjN8cJomQ%3D%3D&trackingId=2EPnay%2F9L5W1VtQwoyKoSw%3D%3D
+    https://sg.linkedin.com/jobs/view/machine-learning-engineer-risk-at-shield-3992961031?position=23&pageNum=0&refId=u15J0Stmj%2FB1NMbq6Ak5DQ%3D%3D&trackingId=3Ji94qa%2BmuZWjkqFIVeQNA%3D%3D
   + [Shopee] Algorithm Engineer (Multimodal AI & Trust Intelligence), Marketplace Intelligence & Data (2027 Graduate) — Singapore, SingaporeActively Hiring
-    https://sg.linkedin.com/jobs/view/algorithm-engineer-multimodal-ai-trust-intelligence-marketplace-intelligence-data-2027-graduate-at-shopee-4444878368?position=9&pageNum=0&refId=2EfuWVWtXt3E9UjN8cJomQ%3D%3D&trackingId=0SIMkRNc%2FZS66LwjzN2okA%3D%3D
+    https://sg.linkedin.com/jobs/view/algorithm-engineer-multimodal-ai-trust-intelligence-marketplace-intelligence-data-2027-graduate-at-shopee-4444878368?position=9&pageNum=0&refId=u15J0Stmj%2FB1NMbq6Ak5DQ%3D%3D&trackingId=WfwhpzB1H1zucUBeOp1IdQ%3D%3D
   + [Tap Growth ai] Senior ML / AI Engineer — Singapore, Singapore
-    https://sg.linkedin.com/jobs/view/senior-ml-ai-engineer-at-tap-growth-ai-4502933578?position=2&pageNum=0&refId=2EfuWVWtXt3E9UjN8cJomQ%3D%3D&trackingId=ym45BFxNPV5C%2BdYmlSJI5g%3D%3D
+    https://sg.linkedin.com/jobs/view/senior-ml-ai-engineer-at-tap-growth-ai-4502933578?position=2&pageNum=0&refId=u15J0Stmj%2FB1NMbq6Ak5DQ%3D%3D&trackingId=7nCdSq3K5qGdkM1CEJ1WcQ%3D%3D
   + [Tata Consultancy Services] Generative AI Engineer — Changi, East Region, SingaporeActively Hiring
-    https://sg.linkedin.com/jobs/view/generative-ai-engineer-at-tata-consultancy-services-4494095607?position=58&pageNum=0&refId=2EfuWVWtXt3E9UjN8cJomQ%3D%3D&trackingId=1hIBNFFBK42LlsDUlYN0VA%3D%3D
+    https://sg.linkedin.com/jobs/view/generative-ai-engineer-at-tata-consultancy-services-4494095607?position=58&pageNum=0&refId=u15J0Stmj%2FB1NMbq6Ak5DQ%3D%3D&trackingId=cU8OCs8wAORDufs%2FtX26jA%3D%3D
   + [TetraMem - Accelerate The World] Machine Learning Engineer — Singapore, SingaporeActively Hiring
-    https://sg.linkedin.com/jobs/view/machine-learning-engineer-at-tetramem-accelerate-the-world-4494739774?position=56&pageNum=0&refId=2EfuWVWtXt3E9UjN8cJomQ%3D%3D&trackingId=M3PSv4x%2Fx9hN2zogDhEiUQ%3D%3D
+    https://sg.linkedin.com/jobs/view/machine-learning-engineer-at-tetramem-accelerate-the-world-4494739774?position=56&pageNum=0&refId=u15J0Stmj%2FB1NMbq6Ak5DQ%3D%3D&trackingId=XtrZu5%2BKFU8jIUmTk4nb2w%3D%3D
   + [The Digital and Intelligence Service (DIS)] Artificial Intelligence (AI) Engineer — Singapore, Singapore
-    https://sg.linkedin.com/jobs/view/artificial-intelligence-ai-engineer-at-the-digital-and-intelligence-service-dis-4494756792?position=31&pageNum=0&refId=2EfuWVWtXt3E9UjN8cJomQ%3D%3D&trackingId=QMflkIWkoQeXHYPJcpadGA%3D%3D
+    https://sg.linkedin.com/jobs/view/artificial-intelligence-ai-engineer-at-the-digital-and-intelligence-service-dis-4494756792?position=31&pageNum=0&refId=u15J0Stmj%2FB1NMbq6Ak5DQ%3D%3D&trackingId=qCVpeGb1I0%2FW6vQnPiUZ%2FA%3D%3D
   + [Thermo Fisher Scientific] Staff/Senior Artificial Intelligence Application Engineer — Singapore, SingaporeActively Hiring
-    https://sg.linkedin.com/jobs/view/staff-senior-artificial-intelligence-application-engineer-at-thermo-fisher-scientific-4499912025?position=38&pageNum=0&refId=2EfuWVWtXt3E9UjN8cJomQ%3D%3D&trackingId=AtXd8FQtMZSYKi1X741liQ%3D%3D
+    https://sg.linkedin.com/jobs/view/staff-senior-artificial-intelligence-application-engineer-at-thermo-fisher-scientific-4499912025?position=38&pageNum=0&refId=u15J0Stmj%2FB1NMbq6Ak5DQ%3D%3D&trackingId=KC5waPou6wDV3NQ2mDKvbA%3D%3D
   + [Thoughtworks] Lead Machine Learning Engineer — Singapore, Singapore
-    https://sg.linkedin.com/jobs/view/lead-machine-learning-engineer-at-thoughtworks-4499416328?position=57&pageNum=0&refId=2EfuWVWtXt3E9UjN8cJomQ%3D%3D&trackingId=QgTdqujjXfnrrGq6hht59A%3D%3D
+    https://sg.linkedin.com/jobs/view/lead-machine-learning-engineer-at-thoughtworks-4499416328?position=57&pageNum=0&refId=u15J0Stmj%2FB1NMbq6Ak5DQ%3D%3D&trackingId=58bwxk1%2BRxw0nleIzl8OdA%3D%3D
   + [TikTok] Machine Learning Engineer (Community Health) - TikTok BRIC Singapore — Singapore, SingaporeActively Hiring
-    https://sg.linkedin.com/jobs/view/machine-learning-engineer-community-health-tiktok-bric-singapore-at-tiktok-4500176849?position=30&pageNum=0&refId=2EfuWVWtXt3E9UjN8cJomQ%3D%3D&trackingId=NkKWvIMOx0%2BWAgp3i79aKw%3D%3D
+    https://sg.linkedin.com/jobs/view/machine-learning-engineer-community-health-tiktok-bric-singapore-at-tiktok-4500176849?position=30&pageNum=0&refId=u15J0Stmj%2FB1NMbq6Ak5DQ%3D%3D&trackingId=GgQ7nvgom4XzQqHzleD%2FeQ%3D%3D
   + [TikTok] Machine Learning Engineer, Monetization Data Alignment — Singapore, Singapore
-    https://sg.linkedin.com/jobs/view/machine-learning-engineer-monetization-data-alignment-at-tiktok-4495045553?position=11&pageNum=0&refId=2EfuWVWtXt3E9UjN8cJomQ%3D%3D&trackingId=SUgJI38tlf3V6AupwlUmFA%3D%3D
+    https://sg.linkedin.com/jobs/view/machine-learning-engineer-monetization-data-alignment-at-tiktok-4495045553?position=11&pageNum=0&refId=u15J0Stmj%2FB1NMbq6Ak5DQ%3D%3D&trackingId=%2BAldKXf6j5DU%2BsXQz3uG7A%3D%3D
   + [Trulyyy] Senior Machine Learning Engineer — Singapore, SingaporeActively Hiring
-    https://sg.linkedin.com/jobs/view/senior-machine-learning-engineer-at-trulyyy-4500970546?position=12&pageNum=0&refId=2EfuWVWtXt3E9UjN8cJomQ%3D%3D&trackingId=gXaREVw3QLiuDwvixvBScw%3D%3D
+    https://sg.linkedin.com/jobs/view/senior-machine-learning-engineer-at-trulyyy-4500970546?position=12&pageNum=0&refId=u15J0Stmj%2FB1NMbq6Ak5DQ%3D%3D&trackingId=WGc6W9l08gYzGoNqz1pUdA%3D%3D
   + [UOB] VP, Machine Learning Engineer, Enterprise AI, Innovation Group — Singapore, SingaporeActively Hiring
-    https://sg.linkedin.com/jobs/view/vp-machine-learning-engineer-enterprise-ai-innovation-group-at-uob-4426221033?position=36&pageNum=0&refId=2EfuWVWtXt3E9UjN8cJomQ%3D%3D&trackingId=MO70tGDoU2GoMlCRDxpgEw%3D%3D
+    https://sg.linkedin.com/jobs/view/vp-machine-learning-engineer-enterprise-ai-innovation-group-at-uob-4426221033?position=36&pageNum=0&refId=u15J0Stmj%2FB1NMbq6Ak5DQ%3D%3D&trackingId=Yy27Z4uE9XnzKqPIkKAxpg%3D%3D
   + [Unison Group] AI Engineer (Azure AI Solutions) — Singapore, Singapore
-    https://sg.linkedin.com/jobs/view/ai-engineer-azure-ai-solutions-at-unison-group-4432097892?position=51&pageNum=0&refId=2EfuWVWtXt3E9UjN8cJomQ%3D%3D&trackingId=sHMeQcXtbqtR%2FwjCtht01Q%3D%3D
+    https://sg.linkedin.com/jobs/view/ai-engineer-azure-ai-solutions-at-unison-group-4432097892?position=51&pageNum=0&refId=u15J0Stmj%2FB1NMbq6Ak5DQ%3D%3D&trackingId=oHIPiZBTw3qjj07%2FAeE%2Byg%3D%3D
   + [Unravel Carbon] Machine Learning Engineer — Singapore, Singapore
-    https://sg.linkedin.com/jobs/view/machine-learning-engineer-at-unravel-carbon-4458378051?position=5&pageNum=0&refId=2EfuWVWtXt3E9UjN8cJomQ%3D%3D&trackingId=8%2BtO%2BZoKcbqHcj%2BbBDCcKg%3D%3D
-  + [VISTRA] AI/Machine Learning Engineer — Singapore, SingaporeActively Hiring
-    https://sg.linkedin.com/jobs/view/ai-machine-learning-engineer-at-vistra-4491621243?position=13&pageNum=0&refId=2EfuWVWtXt3E9UjN8cJomQ%3D%3D&trackingId=ydkxFws9OPo9aDWyKPE9cg%3D%3D
+    https://sg.linkedin.com/jobs/view/machine-learning-engineer-at-unravel-carbon-4458378051?position=5&pageNum=0&refId=u15J0Stmj%2FB1NMbq6Ak5DQ%3D%3D&trackingId=kwTOKZbLxxsoz3SRQ55o3Q%3D%3D
   + [VISTRA] AI Engineer — Singapore, SingaporeActively Hiring
-    https://sg.linkedin.com/jobs/view/ai-engineer-at-vistra-4480606834?position=28&pageNum=0&refId=2EfuWVWtXt3E9UjN8cJomQ%3D%3D&trackingId=L6hHLx5BeXHEtCS%2B2Pzldg%3D%3D
+    https://sg.linkedin.com/jobs/view/ai-engineer-at-vistra-4480606834?position=28&pageNum=0&refId=u15J0Stmj%2FB1NMbq6Ak5DQ%3D%3D&trackingId=MCILhyM8rT6UjvZKiLTeWg%3D%3D
+  + [VISTRA] AI/Machine Learning Engineer — Singapore, SingaporeActively Hiring
+    https://sg.linkedin.com/jobs/view/ai-machine-learning-engineer-at-vistra-4491621243?position=13&pageNum=0&refId=u15J0Stmj%2FB1NMbq6Ak5DQ%3D%3D&trackingId=gii50rIOHHz6WlRSjRPNAQ%3D%3D
   + [Viridien] Senior Machine Learning Engineer — Singapore, Singapore
-    https://sg.linkedin.com/jobs/view/senior-machine-learning-engineer-at-viridien-4490460895?position=17&pageNum=0&refId=2EfuWVWtXt3E9UjN8cJomQ%3D%3D&trackingId=QIHT9qNaUTbK8lGeUIt29w%3D%3D
+    https://sg.linkedin.com/jobs/view/senior-machine-learning-engineer-at-viridien-4490460895?position=17&pageNum=0&refId=u15J0Stmj%2FB1NMbq6Ak5DQ%3D%3D&trackingId=lMJL6AZXsOER%2BkLRhg%2ByRw%3D%3D
   + [WD] Staff Engineer - Machine Learning — Singapore, Singapore
-    https://sg.linkedin.com/jobs/view/staff-engineer-machine-learning-at-wd-4474014713?position=52&pageNum=0&refId=2EfuWVWtXt3E9UjN8cJomQ%3D%3D&trackingId=YNx%2BpNyTKNau1q4LG87nDQ%3D%3D
+    https://sg.linkedin.com/jobs/view/staff-engineer-machine-learning-at-wd-4474014713?position=52&pageNum=0&refId=u15J0Stmj%2FB1NMbq6Ak5DQ%3D%3D&trackingId=kRnvUBxD4apxnLoxVFDi0g%3D%3D
   + [Zurich Insurance] Associate AI Engineer — Singapore, SingaporeActively Hiring
-    https://sg.linkedin.com/jobs/view/associate-ai-engineer-at-zurich-insurance-4499856227?position=24&pageNum=0&refId=2EfuWVWtXt3E9UjN8cJomQ%3D%3D&trackingId=f4EeA1VcJ1peYLgZ1EtDKw%3D%3D
+    https://sg.linkedin.com/jobs/view/associate-ai-engineer-at-zurich-insurance-4499856227?position=24&pageNum=0&refId=u15J0Stmj%2FB1NMbq6Ak5DQ%3D%3D&trackingId=KDhr9REU8zacwZA0G5iX4Q%3D%3D
 
-=== REMOVED (56) ===
-  - [AfterShip] Machine Learning Engineer, AI Agent — Singapore, SingaporeActively Hiring
+=== REMOVED (57) ===
   - [AfterShip] Machine Learning Engineer — Singapore, SingaporeActively Hiring
+  - [AfterShip] Machine Learning Engineer, AI Agent — Singapore, SingaporeActively Hiring
   - [Aleph (Formerly Red Alpha Cyber)] AI Engineer (No Experience Needed) — Singapore, Singapore
-  - [Apple] Apple Media Products - Senior Machine Learning Engineer, Language AI — Singapore, Singapore
+  - [AppLovin] Machine Learning Engineer – Feed Recommendation — Singapore
   - [Apple] Software Engineer, Generative AI & ML — Singapore, Singapore
+  - [Apple] Apple Media Products - Senior Machine Learning Engineer, Language AI — Singapore, Singapore
   - [Arros AI] AI Engineer--Conversational AI — Singapore
-  - [ByteDance] Machine Learning Engineer Graduate (Global E-Commerce, Recommendation) - 2027 Start — SingaporeActively Hiring
   - [ByteDance] Machine Learning Engineer Graduate (Global E-Commerce, Risk Control) - 2027 Start — SingaporeActively Hiring
+  - [ByteDance] Machine Learning Engineer Graduate (Global E-Commerce, Recommendation) - 2027 Start — SingaporeActively Hiring
   - [Capco] AI Engineer - All Levels — SingaporeActively Hiring
   - [Changi Airport Group] Machine Learning Engineer — Singapore, Singapore
   - [DSTA] Engineer/Senior Engineer (Aerospace AI) — Singapore, Singapore
   - [EY] Junior AI Engineers (Associates/Senior Associates) / Technology Consulting, AI & Data — Singapore, SingaporeActively Hiring
-  - [FDE Times] Senior AI Engineer — Singapore, Singapore
   - [Fullerton Health] Artificial Intelligence Engineer (AI) — Singapore, SingaporeActively Hiring
+  - [Google] Staff Research Scientist, AI Alignment — Singapore
+  - [Google] Research Scientist, AI Safety and Security — Singapore
+  - [H2O.ai] AI Engineer — Singapore, Singapore
   - [HongYeGroup] AI engineer — Singapore
   - [Julius Baer] Machine Learning Engineer — Singapore, Singapore
   - [Kerry Consulting] Senior applied AI engineer — Singapore River, Central Singapore Community Development Council, Singapore
@@ -135,8 +138,8 @@ Total active listings: 84 (was 85)
   - [Land Transport Authority (LTA) Singapore] [LTA-TRO] SNR/ EXECUTIVE AI/ML ENGINEER, INTELLIGENT TPT SYSTEMS DEVELOPMENT — Singapore, Singapore
   - [MediaTek] [2027 Campus Hire] AI Algorithm Engineer — SingaporeActively Hiring
   - [Ministry of Defence of Singapore] AI Developer - DIS — Singapore, Singapore
-  - [Monee] Machine Learning Engineer, LLM/VLM - Monee — Singapore, SingaporeActively Hiring
   - [Monee] Deep Learning Engineer - Monee — Singapore, SingaporeActively Hiring
+  - [Monee] Machine Learning Engineer, LLM/VLM - Monee — Singapore, SingaporeActively Hiring
   - [Motional] Senior Machine Learning Engineer - Perception — Singapore
   - [NCS Group] #EG AI Engineer (Contact Centre) — Singapore, Singapore
   - [Omio] Senior AI Engineer — SingaporeActively Hiring
@@ -144,31 +147,29 @@ Total active listings: 84 (was 85)
   - [PayPal] Sr Machine Learning Engineer — Singapore, Singapore
   - [PayPal] Staff Machine Learning Engineer — Singapore, SingaporeActively Hiring
   - [Prudential Services Singapore Pte Ltd] Generative AI Engineer — Singapore, Singapore
-  - [RSM - Singapore] Associate, AI Engineering — Singapore, Singapore
-  - [Reolink] Lead of AI Engineer | GenAI, LLM & Agentic AI — Singapore
+  - [Rapsys Tech Solutions] Senior ML / AI Engineer — Singapore, Singapore
+  - [Reolink] Lead of AI Engineer | GenAI, LLM & Agentic AI — SingaporeActively Hiring
   - [RevUp Consulting] Senior AI Engineer, GenAI and Agentic AI | Global Medtech Group — Singapore, SingaporeActively Hiring
   - [SAP] Senior Machine Learning Engineer - Joule Platform Services, SAP Labs Singapore — Singapore, SingaporeActively Hiring
   - [SGInnovate] Senior AI & Machine Learning Engineer — Singapore, SingaporeActively Hiring
   - [SHIELD] Machine Learning Engineer (Risk) — Singapore, SingaporeActively Hiring
   - [Shopee] Algorithm Engineer (Multimodal AI & Trust Intelligence), Marketplace Intelligence & Data (2027 Graduate) — Singapore, SingaporeActively Hiring
-  - [Singapore Land Authority (SLA)] AI Engineer (Digital, AI and Transformation) — Singapore, Singapore
+  - [Tap Growth ai] Senior ML / AI Engineer — Singapore, Singapore
   - [Tata Consultancy Services] Generative AI Engineer — Changi, East Region, SingaporeActively Hiring
   - [TetraMem - Accelerate The World] Machine Learning Engineer — Singapore, SingaporeActively Hiring
   - [The Digital and Intelligence Service (DIS)] Artificial Intelligence (AI) Engineer — Singapore, Singapore
   - [Thermo Fisher Scientific] Staff/Senior Artificial Intelligence Application Engineer — Singapore, SingaporeActively Hiring
   - [Thoughtworks] Lead Machine Learning Engineer — Singapore, Singapore
-  - [TikTok] Machine Learning Engineer, Monetization Data Alignment — Singapore, Singapore
   - [TikTok] Machine Learning Engineer (Community Health) - TikTok BRIC Singapore — Singapore, SingaporeActively Hiring
+  - [TikTok] Machine Learning Engineer, Monetization Data Alignment — Singapore, Singapore
   - [Trulyyy] Senior Machine Learning Engineer — Singapore, SingaporeActively Hiring
   - [UOB] VP, Machine Learning Engineer, Enterprise AI, Innovation Group — Singapore, SingaporeActively Hiring
   - [Unison Group] AI Engineer (Azure AI Solutions) — Singapore, Singapore
-  - [Unknown] Machine Learning Engineer (Production Systems)| Retail & Supply Chain AI — Singapore
   - [Unravel Carbon] Machine Learning Engineer — Singapore, Singapore
   - [VISTRA] AI/Machine Learning Engineer — Singapore, SingaporeActively Hiring
   - [VISTRA] AI Engineer — Singapore, SingaporeActively Hiring
   - [Viridien] Senior Machine Learning Engineer — Singapore, Singapore
   - [WD] Staff Engineer - Machine Learning — Singapore, Singapore
-  - [Zuler] AI Algorithm Engineer (Mandarin-speaking) — Singapore
   - [Zurich Insurance] Associate AI Engineer — Singapore, SingaporeActively Hiring
 
 ---
